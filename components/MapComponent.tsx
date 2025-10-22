@@ -42,11 +42,25 @@ const MapComponent = () => {
         [12.9806, 77.6036],
       ];
       
-      // Crear una polilínea para la ruta
-      L.polyline(routePoints, {
+      // Crear una polilínea para la ruta con animación
+      const polyline = L.polyline([], {
         color: '#F59E0B', // Color ámbar para coincidir con el diseño
         weight: 5,
       }).addTo(map);
+      
+      // Animación para trazar la línea
+      let i = 0;
+      const animateRoute = () => {
+        if (i < routePoints.length) {
+          const currentPath = routePoints.slice(0, i + 1);
+          polyline.setLatLngs(currentPath);
+          i++;
+          setTimeout(animateRoute, 200); // Velocidad de la animación
+        }
+      };
+      
+      // Iniciar la animación
+      animateRoute();
       
       // Añadir marcadores de inicio y fin
       const startIcon = L.divIcon({
@@ -76,4 +90,4 @@ const MapComponent = () => {
   return <div ref={mapRef} className="h-full w-full z-0" />;
 };
 
-export default MapComponent;
+export default MapComponent;  

@@ -1,50 +1,26 @@
-/* app/globals.css
-   Tailwind preflight + reglas globales seguras
-*/
+@import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-/* Variables globales (útiles para temas) */
-:root{
-  --bg: #f8fafc;        /* fondo claro */
-  --fg: #0f172a;        /* texto principal (slate-900) */
-  --muted: #64748b;     /* texto secundario */
-  --accent: #f59e0b;    /* amber-500 */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
 }
 
-/* Tamaño base humano */
-html, body, #__next {
-  height: 100%;
-  font-size: 16px;
-  margin: 0;
-  padding: 0;
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
 }
 
-/* Tipografía y suavizado */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
 body {
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background-color: var(--bg);
-  color: var(--fg);
-  line-height: 1.4;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
 }
-
-/* Encabezados con tamaños razonables (usa clases Tailwind para variarlos) */
-h1 { font-size: 2rem; line-height: 1.1; margin: 0 0 0.5rem 0; }
-h2 { font-size: 1.5rem; line-height: 1.15; margin: 0 0 0.4rem 0; }
-h3 { font-size: 1.25rem; line-height: 1.15; margin: 0 0 0.35rem 0; }
-
-/* Utilities CSS simples (si tu HTML usa estas clases) */
-.bg-background { background-color: var(--bg) !important; }
-.text-foreground { color: var(--fg) !important; }
-.text-muted-foreground { color: var(--muted) !important; }
-.accent { color: var(--accent); }
-
-/* Ajustes mínimos para evitar que textos se escalen por accidente */
-html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
-
-/* Si usas Leaflet y no lo importaste en layout, puedes incluir su CSS en layout <head>.
-   No pongas @import "tw-animate-css"; acá si no lo tienes instalado. */

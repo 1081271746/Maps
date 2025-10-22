@@ -42,7 +42,7 @@ export default function Home() {
             </button>
             
             {/* Indicador de distancia */}
-            <div className="absolute bottom-8 left-8 bg-amber-400 text-white font-bold py-2 px-4 rounded-full z-10">
+            <div className="absolute bottom-8 left-8 bg-amber-400 text-black font-bold py-2 px-4 rounded-full z-10">
               <span className="text-xl">2.03</span>
               <span className="text-sm ml-1">km</span>
             </div>
@@ -60,12 +60,10 @@ export default function Home() {
                 </svg>
               </div>
               <div>
-                <p className="font-semibold">Running</p>
-                <div className="flex items-center">
-                  <p className="text-sm text-gray-300">3000 meters per day</p>
-                  <div className="w-24 h-1 bg-gray-700 rounded-full ml-2">
-                    <div className="w-1/2 h-1 bg-amber-400 rounded-full"></div>
-                  </div>
+                <p className="font-semibold text-gray-400">Running</p>
+                <p className="text-sm text-gray-400">3000 meters per day</p>
+                <div className="w-24 h-1 bg-gray-700 rounded-full mt-1">
+                  <div className="w-1/2 h-1 bg-amber-400 rounded-full"></div>
                 </div>
               </div>
             </div>
@@ -75,12 +73,13 @@ export default function Home() {
         {/* Sección de estadísticas */}
         <div className="p-4">
           <div className="bg-gray-50 p-4 rounded-xl">
-            <h2 className="text-xl font-bold mb-4">Today</h2>
+            <h2 className="text-xl font-bold mb-4 text-black">Today</h2>
             <div className="flex justify-between">
               <div className="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm">
                 <div className="mb-1">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-teal-500" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                    <path d="M9 14l6-6m-5.7.7l.7-.7-.7.7zM4 9h1v1H4V9zm0 4h1v1H4v-1zm0-8h1v1H4V5zm0-4h1v1H4V1zM8 1h1v1H8V1zm4 0h1v1h-1V1zm4 0h1v1h-1V1zm4 0h1v1h-1V1zm4 4h-1V4h1v1zm0 4h-1V8h1v1zm0 4h-1v-1h1v1zm0 4h-1v-1h1v1zm-4 4h-1v-1h1v1zm-4 0h-1v-1h1v1zm-4 0h-1v-1h1v1zm-4 0h-1v-1h1v1z" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
                 </div>
                 <p className="font-bold text-lg text-black">2.03</p>
@@ -89,7 +88,7 @@ export default function Home() {
               
               <div className="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm">
                 <div className="mb-1">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
@@ -99,7 +98,7 @@ export default function Home() {
               
               <div className="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm">
                 <div className="mb-1">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
                   </svg>
                 </div>
